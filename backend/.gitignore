@@ -1,0 +1,73 @@
+# --------------------
+# Node & Package Managers
+# --------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --------------------
+# Environment variables
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# Build / Runtime
+# --------------------
+dist/
+build/
+coverage/
+
+# --------------------
+# Logs
+# --------------------
+logs/
+*.log
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------
+# Uploads / Temp Files
+# --------------------
+public/temp/
+uploads/
+tmp/
+
+# --------------------
+# Database
+# --------------------
+*.sqlite
+*.db
+
+# --------------------
+# Docker (optional)
+# --------------------
+docker-compose.override.yml
+
+# --------------------
+# Cloud / Secrets
+# --------------------
+*.pem
+*.key
+*.crt
+
+# --------------------
+# Misc
+# --------------------
+.cache/
+.eslintcache
